@@ -8,6 +8,7 @@ overrides:
   brace-expansion@2: 2.1.8
   minimatch@9: 11.0.10
   brace-expansion@5: 5.0.13
+  semver@7: 7.8.6
 
 importers:
 
@@ -179,8 +180,8 @@ packages:
     resolution: {integrity: sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==}
     engines: {node: '>=12'}
 
-  semver@7.8.1:
-    resolution: {integrity: sha512-rkVq3IXh+4FDGch+KwzX3aV9W3kO54GyEgpvBzSyctDA6Xtd7RJQV1xmXbeQp5v7+VzLOfVqiutSE6GICgPFvg==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -252,7 +253,7 @@ snapshots:
       is-wsl: 2.2.0
       lilconfig: 3.1.3
       minimatch: 11.0.10
-      semver: 7.8.1
+      semver: 7.8.6
       string-width: 4.2.3
       supports-color: 8.1.1
       tinyglobby: 0.2.16
@@ -366,7 +367,7 @@ snapshots:
 
   picomatch@4.0.4: {}
 
-  semver@7.8.1: {}
+  semver@7.8.6: {}
 
   sisteransi@1.0.5: {}
 
